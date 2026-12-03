@@ -1,174 +1,73 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>Установка HCL Traveler Companion</title>
-  <style>
-    :root{--bg:#f4f6fa;--card:#fff;--ink:#172033;--muted:#667085;--line:#e6eaf0;--blue:#245eea;--blue2:#1747bd;--green:#16845b;--shadow:0 12px 34px rgba(20,35,65,.08)}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-    .wrap{width:min(760px,100% - 32px);margin:0 auto;padding:36px 0 56px}
-    .top{display:flex;align-items:center;gap:12px;margin-bottom:26px}
-    .logo{width:44px;height:44px;border-radius:13px;background:#172b52;color:#fff;display:grid;place-items:center;font-weight:800;letter-spacing:-1px}
-    .brand{font-size:13px;color:var(--muted);font-weight:650;letter-spacing:.08em;text-transform:uppercase}
-    h1{font-size:clamp(30px,6vw,43px);line-height:1.12;letter-spacing:-.04em;margin:0 0 13px}
-    .lead{font-size:18px;color:var(--muted);margin:0;max-width:620px}
-    .hero{padding:34px 32px;background:linear-gradient(135deg,#101827,#1c3767);border-radius:24px;color:white;box-shadow:var(--shadow);margin-bottom:20px}
-    .hero .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#b9c9ed;font-weight:700;margin-bottom:12px}
-    .hero p{color:#d7e1f4;margin:0}
-    .pill{display:inline-flex;align-items:center;gap:7px;margin-top:22px;padding:8px 12px;border:1px solid #ffffff35;border-radius:99px;color:#e8efff;font-size:13px}
-    .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:16px 0;box-shadow:0 4px 18px rgba(20,35,65,.035)}
-    .step{display:flex;gap:16px}
-    .num{flex:0 0 36px;height:36px;border-radius:12px;background:#eaf0ff;color:var(--blue);font-weight:800;display:grid;place-items:center}
-    h2{font-size:20px;letter-spacing:-.02em;margin:0 0 8px}
-    .step p,.card p{margin:0;color:var(--muted)}
-    .step p+p{margin-top:10px}
-    .path{display:inline-block;background:#f1f4f8;border:1px solid #e8edf4;border-radius:8px;padding:3px 8px;color:#27344c;font-weight:650;font-size:14px}
-    .note{border-left:3px solid #e3a32b;background:#fff9eb;padding:14px 16px;border-radius:0 12px 12px 0;color:#75551b;font-size:14px;margin-top:14px}
-    .safe{border-left:3px solid var(--green);background:#effaf5;padding:14px 16px;border-radius:0 12px 12px 0;color:#245b46;font-size:14px;margin-top:14px}
-    .app{display:flex;align-items:center;gap:15px}
-    .appicon{width:58px;height:58px;border-radius:15px;background:#eaf0ff;display:grid;place-items:center;color:#234fae;font-weight:850;font-size:21px;letter-spacing:-1px}
-    .appname{font-weight:750;font-size:17px}
-    .meta{font-size:13px;color:var(--muted);margin-top:2px}
-    .btn{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin-top:18px;padding:15px 18px;background:var(--blue);color:#fff;text-decoration:none;border-radius:13px;font-weight:750;transition:.15s}
-    .btn:hover{background:var(--blue2);transform:translateY(-1px)}
-    .btn.secondary{background:#edf2ff;color:#214db7}
-    .btn.secondary:hover{background:#e2eaff}
-    .small{font-size:13px;color:var(--muted)}
-    .checklist{list-style:none;padding:0;margin:13px 0 0}
-    .checklist li{display:flex;gap:10px;padding:7px 0;color:#465268}
-    .check{color:var(--green);font-weight:900}
-    details{border-top:1px solid var(--line);padding:15px 0}
-    details:last-child{padding-bottom:0}
-    summary{font-weight:700;cursor:pointer}
-    details p{margin:10px 0 0;color:var(--muted)}
-    footer{text-align:center;color:#8a94a6;font-size:12px;padding:20px 10px}
-    a.inline{color:var(--blue);font-weight:650}
-    @media(max-width:520px){.wrap{width:min(100% - 22px,760px);padding-top:20px}.hero{padding:26px 22px;border-radius:19px}.card{padding:19px;border-radius:17px}.lead{font-size:16px}.step{gap:12px}}
-  </style>
-</head>
-<body>
-  <main class="wrap">
-    <div class="top">
-      <div class="logo">HCL</div>
-      <div class="brand">Инструкция для сотрудников</div>
-    </div>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14213d">
+<title>HCL Traveler Companion — установка и настройка почты</title>
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--ink:#172033;--muted:#667085;--blue:#245eea;--line:#e4e8ef}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main{width:min(760px,calc(100% - 24px));margin:24px auto 50px}.hero{padding:30px;background:linear-gradient(135deg,#101827,#24477c);color:white;border-radius:22px;margin-bottom:16px}
+.hero p{color:#dce6f7}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#b9c9ed}
+h1{font-size:clamp(29px,6vw,42px);line-height:1.13;letter-spacing:-.04em;margin:10px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:14px 0}
+.step{display:flex;gap:14px}.n{flex:0 0 36px;height:36px;border-radius:11px;background:#eaf0ff;color:var(--blue);font-weight:800;display:grid;place-items:center}
+h2{font-size:20px;margin:0 0 8px}p{margin:0;color:var(--muted)}p+p{margin-top:9px}
+.path{display:inline-block;background:#f0f3f8;border-radius:7px;padding:2px 7px;font-size:14px;font-weight:650;color:#29364d}
+.box{background:#f7f9fc;border:1px solid var(--line);padding:14px;border-radius:12px;margin-top:12px}
+.box strong{display:block;margin:7px 0 2px}.note,.safe{padding:13px 15px;border-radius:0 10px 10px 0;margin-top:13px;font-size:14px}
+.note{background:#fff8e9;border-left:3px solid #d99a22;color:#72531b}.safe{background:#effaf5;border-left:3px solid #16845b;color:#245b46}
+.btn{display:block;text-align:center;text-decoration:none;background:var(--blue);color:white;padding:14px;border-radius:12px;font-weight:750;margin-top:15px}
+ol{padding-left:22px;color:#465268;margin:10px 0 0}li{padding:4px 0}code{overflow-wrap:anywhere;background:#eef2f7;padding:3px 6px;border-radius:6px}
+details{border-top:1px solid var(--line);padding:13px 0}summary{font-weight:700;cursor:pointer}details p{margin-top:8px}
+.small{font-size:13px;margin-top:8px}footer{text-align:center;color:#8791a2;font-size:12px;padding:18px}
+@media(max-width:520px){main{margin-top:12px}.hero{padding:23px}.card{padding:17px}.step{gap:11px}}
+</style></head><body><main>
+<section class="hero"><div class="eyebrow">Инструкция для сотрудников · iPhone и iPad</div>
+<h1>Установка HCL Traveler Companion и настройка почты</h1>
+<p>Выполните шаги по порядку: войдите в корпоративный Apple Account для загрузки приложения, добавьте почту и настройте HCL Companion.</p></section>
 
-    <section class="hero">
-      <div class="eyebrow">Установка на iPhone и iPad</div>
-      <h1>HCL Traveler<br>Companion</h1>
-      <p>Установите приложение из американского App Store, используя корпоративную учётную запись Apple только для покупок.</p>
-      <div class="pill">⏱ Обычно занимает 3–5 минут</div>
-    </section>
+<section class="card"><div class="step"><div class="n">1</div><div><h2>Откройте настройки Apple Account</h2>
+<p>Откройте <span class="path">Настройки</span>, нажмите на своё имя в верхней части экрана и выберите <span class="path">Контент и покупки</span>.</p></div></div></section>
 
-    <section class="card">
-      <div class="step">
-        <div class="num">1</div>
-        <div>
-          <h2>Откройте настройки Apple Account</h2>
-          <p>На iPhone откройте <span class="path">Настройки</span> и нажмите на своё имя в верхней части экрана.</p>
-          <p>Выберите <span class="path">Медиаматериалы и покупки</span>.</p>
-        </div>
-      </div>
-    </section>
+<section class="card"><div class="step"><div class="n">2</div><div><h2>Войдите в корпоративный US Apple Account</h2>
+<p>В разделе «Контент и покупки» выйдите из текущей учётной записи и выберите вход с другим Apple Account.</p>
+<div class="box"><strong>Логин Apple Account</strong><a href="mailto:grandlineapple@icloud.com">grandlineapple@icloud.com</a>
+<strong>Пароль</strong><p>Предоставит администратор IT.</p>
+<strong>Код двухфакторной авторизации</strong><p>Запросите у IT-инженера: <a href="tel:+79649159944">+7 964 915 99 44</a>.</p></div>
+<div class="safe"><b>Важно:</b> выходите только из «Контент и покупки». Не выходите из iCloud и не отключайте синхронизацию личных данных.</div>
+<div class="note">Не вводите пароль на этой странице и не отправляйте его по электронной почте или в заявке. Вводите пароль только в системном окне Apple.</div></div></div></section>
 
-    <section class="card">
-      <div class="step">
-        <div class="num">2</div>
-        <div>
-          <h2>Войдите в корпоративный US Apple Account</h2>
-          <p>Нажмите <span class="path">Выйти</span> в разделе «Медиаматериалы и покупки». Затем снова откройте этот раздел и выберите вход с другим Apple Account.</p>
-          <p>Введите логин американской учётной записи, предоставленный администратором, и пароль, полученный по защищённому каналу. При необходимости подтвердите вход кодом двухфакторной аутентификации.</p>
-          <div class="safe"><strong>Важно:</strong> выходите только из «Медиаматериалов и покупок». Не нажимайте «Выйти» из iCloud и не отключайте синхронизацию фотографий, контактов или других данных.</div>
-          <div class="note">Если на устройстве включены ограничения организации (MDM), либо система сообщает, что смена учётной записи запрещена, обратитесь к IT-службе.</div>
-        </div>
-      </div>
-    </section>
+<section class="card"><div class="step"><div class="n">3</div><div><h2>Установите HCL Traveler Companion</h2>
+<p>Откройте американскую страницу приложения в App Store, нажмите Get / Загрузить и дождитесь установки.</p>
+<a class="btn" href="https://apps.apple.com/us/app/hcl-traveler-companion/id346633404" target="_blank" rel="noopener noreferrer">Открыть HCL Traveler Companion в App Store ↗</a></div></div></section>
 
-    <section class="card">
-      <div class="step">
-        <div class="num">3</div>
-        <div style="flex:1">
-          <h2>Откройте страницу приложения</h2>
-          <p>После входа откройте американскую страницу HCL Traveler Companion.</p>
-          <div style="height:16px"></div>
-          <div class="app">
-            <div class="appicon">HCL</div>
-            <div>
-              <div class="appname">HCL Traveler Companion</div>
-              <div class="meta">HCL America Inc. · Бесплатно · iOS 15.0+</div>
-            </div>
-          </div>
-          <a class="btn" href="https://apps.apple.com/us/app/hcl-traveler-companion/id346633404" target="_blank" rel="noopener noreferrer">Открыть в App Store <span aria-hidden="true">↗</span></a>
-          <p class="small" style="margin-top:11px">Если ссылка открылась в браузере, нажмите «Открыть» для перехода в App Store.</p>
-        </div>
-      </div>
-    </section>
+<section class="card"><div class="step"><div class="n">4</div><div><h2>Добавьте корпоративную почту в iPhone</h2>
+<ol>
+<li>Откройте <span class="path">Настройки</span> телефона и перейдите в настройки стандартного приложения «Почта».</li>
+<li>Откройте <span class="path">Учётные записи</span> (или «Аккаунты» — название зависит от версии iOS).</li>
+<li>Нажмите <span class="path">Добавить учётную запись</span>.</li>
+<li>Выберите <span class="path">Microsoft Exchange</span>.</li>
+<li>Введите свой адрес электронной почты и описание учётной записи, затем нажмите «Далее».</li>
+<li>В появившемся окне нажмите «Настроить вручную».</li>
+<li>Введите пароль от мобильного Lotus и снова нажмите «Далее».</li>
+</ol>
+<div class="note"><b>Если пароль от мобильного Lotus неизвестен:</b> запросите его с рабочего ПК. В окне почты откройте «Действия» → «Доп.» → «Сбросить интернет пароль». Затем используйте новый пароль при настройке на телефоне.</div>
+</div></div></section>
 
-    <section class="card">
-      <div class="step">
-        <div class="num">4</div>
-        <div>
-          <h2>Установите приложение</h2>
-          <p>Нажмите <span class="path">Get</span> или значок загрузки, подтвердите установку и дождитесь появления приложения на домашнем экране.</p>
-          <ul class="checklist">
-            <li><span class="check">✓</span> Приложение установлено</li>
-            <li><span class="check">✓</span> Иконка HCL Traveler Companion появилась на экране</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+<section class="card"><div class="step"><div class="n">5</div><div><h2>Настройте HCL Traveler Companion</h2>
+<p>Откройте приложение и заполните параметры. В поле пароля введите <strong>интернет-пароль от корпоративной почты</strong> (пароль мобильного Lotus), а не пароль Apple Account:</p><div class="box"><strong>Имя пользователя</strong><p>Ваш корпоративный адрес электронной почты</p><strong style="display:block;margin-top:10px">Пароль</strong><p>Интернет-пароль от корпоративной почты (мобильный Lotus)</p>
+<strong>Сервер</strong><p><a href="https://m.grandline.ru/servlet/traveler" target="_blank" rel="noopener noreferrer">https://m.grandline.ru/servlet/traveler</a></p></div>
+<a class="btn" href="https://m.grandline.ru/servlet/traveler" target="_blank" rel="noopener noreferrer">Открыть адрес сервера ↗</a>
+<p class="small">Если подключение не проходит, обратитесь к администратору HCL Traveler.</p></div></div></section>
 
-    <section class="card">
-      <div class="step">
-        <div class="num">5</div>
-        <div>
-          <h2>Вернитесь к личной учётной записи</h2>
-          <p>Снова откройте <span class="path">Настройки → ваше имя → Медиаматериалы и покупки</span>.</p>
-          <p>Нажмите <span class="path">Выйти</span>, затем войдите под своим обычным Apple Account.</p>
-          <div class="safe">Установленное приложение останется на устройстве. Для его обновления в будущем может потребоваться снова войти в тот Apple Account, с которого приложение было загружено.</div>
-        </div>
-      </div>
-    </section>
+<section class="card"><div class="step"><div class="n">6</div><div><h2>Вернитесь к личному Apple Account</h2>
+<p>После установки снова откройте <span class="path">Настройки → ваше имя → Контент и покупки</span>. Выйдите из корпоративного US Apple Account и войдите под своей обычной учётной записью.</p>
+<div class="safe">Установленное приложение останется на устройстве. Для его обновления App Store может запросить Apple Account, с которого приложение было загружено.</div></div></div></section>
 
-    <section class="card">
-      <h2>Перед началом — проверьте</h2>
-      <ul class="checklist">
-        <li><span class="check">✓</span> Есть подключение к интернету</li>
-        <li><span class="check">✓</span> Устройство работает на iOS/iPadOS 15 или новее</li>
-        <li><span class="check">✓</span> У вас есть логин US Apple Account и пароль от администратора</li>
-        <li><span class="check">✓</span> Вы можете получить код двухфакторной аутентификации, если он потребуется</li>
-      </ul>
-    </section>
-
-    <section class="card">
-      <h2>Частые вопросы</h2>
-      <details>
-        <summary>Нужно ли менять регион моего основного Apple Account?</summary>
-        <p>Нет. В этой инструкции используется отдельный вход в «Медиаматериалы и покупки». Не меняйте страну/регион основного аккаунта и не выходите из iCloud.</p>
-      </details>
-      <details>
-        <summary>Почему App Store просит подтвердить аккаунт или оплату?</summary>
-        <p>Следуйте только официальным подсказкам Apple. Не вводите вымышленные платёжные данные и не используйте чужой адрес. Если App Store не пропускает дальше, обратитесь к администратору учётной записи.</p>
-      </details>
-      <details>
-        <summary>Приложение установлено, но не открывает защищённую почту. Что делать?</summary>
-        <p>Для работы Companion необходима настроенная учётная запись HCL Traveler и поддержка со стороны сервера организации. Обратитесь к администратору HCL Traveler.</p>
-      </details>
-      <details>
-        <summary>Понадобится ли US Apple Account для обновления?</summary>
-        <p>Возможно. App Store может запросить Apple Account, использованный при первоначальной загрузке приложения. Согласуйте обновления с IT-службой.</p>
-      </details>
-    </section>
-
-    <section class="card">
-      <h2>Нужна помощь?</h2>
-      <p>Если вход не получается, приложение недоступно или появляется сообщение об ошибке, обратитесь в корпоративную IT-службу. Не отправляйте пароль Apple Account в заявке или по электронной почте.</p>
-    </section>
-
-    <footer>Корпоративная инструкция · HCL Traveler Companion<br>Ссылки ведут на официальные ресурсы Apple и HCL</footer>
-  </main>
-</body>
-</html>
+<section class="card"><h2>Частые вопросы</h2>
+<details><summary>Не получается войти в US Apple Account</summary><p>Пароль запросите у администратора IT, код двухфакторной авторизации — у IT-инженера по указанному выше телефону.</p></details>
+<details><summary>Не удаётся добавить Exchange</summary><p>Используйте пароль от мобильного Lotus, а не пароль Apple Account. Если пароль неизвестен, сбросьте его с рабочего компьютера по инструкции выше.</p></details>
+<details><summary>HCL Traveler Companion не подключается</summary><p>Проверьте, что имя пользователя — ваш корпоративный адрес, а сервер указан как <code>https://m.grandline.ru/servlet/traveler</code>. При необходимости обратитесь в IT-службу.</p></details>
+</section>
+<footer>Корпоративная инструкция · HCL Traveler Companion<br>Пароли и коды подтверждения не хранятся на этой странице</footer>
+</main></body></html>
